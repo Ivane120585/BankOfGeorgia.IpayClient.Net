@@ -4,3 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "nuget"
+    directories:
+      - "/Solution/BankOfGeorgia.IpayClient"
+      - "/Solution/Docs/Example.WebApp"
+      - "/Solution/Testing/BankOfGeorgia.IpayClient.TestApp"
+      - "/Solution/Testing/BankOfGeorgia.IpayClient.Tests"
+    schedule:
+      interval: "weekly"
